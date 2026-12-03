@@ -1,0 +1,6 @@
+[
+  {"ts": "2026-12-03T10:00:00+00:00", "domain": "<conceptual_placeholder>.c2-check.example"},
+  {"ts": "2026-12-03T10:00:10+00:00", "domain": "<conceptual_placeholder>.c2-check.example"},
+  {"ts": "2026-12-03T10:00:20+00:00", "domain": "<conceptual_placeholder>.c2-check.example"},
+  {"ts": "2026-12-03T10:01:00+00:00", "domain": "www.example.org"}
+]
